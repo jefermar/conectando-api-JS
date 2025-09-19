@@ -1,15 +1,19 @@
 {
-  "name": "js-ohhh",
+  "name": "conectando-api-con-js",
   "version": "1.0.0",
-  "description": "asincronismo",
+  "description": "conectando api",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "jefermar"
+    "url": "git+https://github.com/jefermar/marianiv2.git"
   },
-  "author": "jefer",
-  "license": "ISC"
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jefermar/marianiv2/issues"
+  },
+  "homepage": "https://github.com/jefermar/marianiv2#readme"
 }
