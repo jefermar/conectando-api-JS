@@ -52,7 +52,7 @@ async function cargarImagenes() {
 
     // Agregamos al contenedor principal
     contenedor.appendChild(card);
-
+    
   });
 }
 
